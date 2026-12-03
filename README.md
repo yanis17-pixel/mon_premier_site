@@ -8,10 +8,11 @@
 </head>
 <body>      
 Un dépôt pour mon premier site de NSI
-<ol>
-    <li>CSS n°dfa2-9642190</li>
+<!-- Bloc menu -->
+    <div id="menu">
+        <li><a href="#HTML"> HTML n°`9a5c-9642193`</a></li>
+        <li><a href="#CSS"> CSSn°dfa2-9642190</a></li>
 
 
-</ol>
 </body>
 </html>
