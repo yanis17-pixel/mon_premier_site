@@ -1,1 +1,1 @@
-Un dépôt pour éberger mes projets NSI
+Un dépôt pour héberger mes projets NSI
